@@ -1,0 +1,40 @@
+name     : nativephp/electron
+descrip. : Electron wrapper for the NativePHP framework.
+keywords : laravel, electron, nativephp
+versions : 1.3.0, 1.2.0, 1.1.1, 1.1.0, 1.0.0, 1.0.0-beta.8, 1.0.0-beta.7, 1.0.0-beta.6, 1.0.0-beta.5, 1.0.0-beta.4, 1.0.0-beta.3, 1.0.0-beta.2, 1.0.0-beta.1, 0.9.0, 0.8.7, 0.8.6, 0.8.5, 0.8.4, 0.8.3, 0.8.2, 0.8.1, 0.8.0, 0.7.4, 0.7.3, 0.7.2, 0.7.1, 0.7.0, 0.6.5, 0.6.4, 0.6.3, 0.6.2, 0.6.1, 0.6.0, 0.5.1, 0.5.0, 0.4.0, 0.3.3, 0.3.2, 0.3.1, 0.3.0, 0.2.0, 0.1.2, 0.1.1, 0.1.0, dev-dependabot/github_actions/dependabot/fetch-metadata-2.5.0, dev-fix/scheduler-process-EBADF-error, dev-enhancement/remove-storage-link-command, dev-fix/use-vendor-root-certificates-for-custom-binaries, dev-fix/disable-notarization-on-non-mac-build-targets, dev-fix/remove-redundant-workingDirectory-parameter-from-windows-deep-link-event, dev-enhancement/always-exclude-hot-file-from-builds, dev-fix/only-use-publisher-config-when-updater-enabled, dev-fix/windows-php-server-port-negotiation, dev-fix/windows-fsevents-build-error, dev-fix-symfony-console-deprecation-notice, dev-chore/update-dependencies, dev-chore/pull-in-blocking-menubar-lib-and-upgrade-electron, dev-feature/extras, dev-enhancement/disable-node-integration, dev-dependabot/github_actions/stefanzweifel/git-auto-commit-action-7, dev-dependabot/github_actions/actions/setup-node-6, dev-dependabot/github_actions/actions/checkout-6, dev-dependabot/github_actions/peter-evans/create-pull-request-8, dev-feature/improve-printing, dev-fix-hanging-on-storage-link, dev-feature/bootup-error-reporting, dev-chore/build-plugin, dev-feature/build-with-obfuscated-bundle, dev-fix-deepLinkProtocol, dev-feat-test-pull-request-against-plugin-building, dev-fix-linting-workflow, dev-l12-compatibility, dev-constraints, dev-feat/bundle-builds, dev-chore/build-and-publish-command-symmetry, dev-refactor-tests, dev-fix-autoupdater-import, dev-fix-build-plugin-workflow, dev-chore/update-php-bin, dev-fix-fileperms-stat-failed-on-symlink, dev-fix-dont-cache-config-while-in-dev, dev-chore/remove-l10-support, dev-vitest, dev-fix-set-log-level-to-warning-in-production, dev-fix-app-version, dev-main
+type     : library
+license  : MIT License (MIT) (OSI approved) https://spdx.org/licenses/MIT.html#licenseText
+homepage : https://github.com/nativephp/electron
+source   : [git] https://github.com/NativePHP/electron.git 1f1267e3a91ddf6fbc7fd667a2de92d300fcdd0a
+dist     : [zip] https://api.github.com/repos/NativePHP/electron/zipball/1f1267e3a91ddf6fbc7fd667a2de92d300fcdd0a 1f1267e3a91ddf6fbc7fd667a2de92d300fcdd0a
+names    : nativephp/electron
+
+support
+source : https://github.com/NativePHP/electron/tree/1.3.0
+
+autoload
+psr-4
+Native\Electron\ => src/
+
+requires
+php ^8.3
+illuminate/contracts ^10.0|^11.0|^12.0
+laravel/prompts ^0.1.1|^0.2|^0.3
+nativephp/laravel ^1.0
+nativephp/php-bin ^1.0
+spatie/laravel-package-tools ^1.16.4
+symfony/filesystem ^6.4|^7.2
+ext-zip *
+
+requires (dev)
+laravel/pint ^1.0
+nunomaduro/collision ^7.9|^8.1.1
+larastan/larastan ^2.0.1|^3.0
+orchestra/testbench ^8.18|^9.0|^10.0
+pestphp/pest ^2.7|^3.7
+pestphp/pest-plugin-arch ^2.0|^3.0
+pestphp/pest-plugin-laravel ^2.0|^3.1
+phpstan/extension-installer ^1.1
+phpstan/phpstan-deprecation-rules ^1.0|^2.0
+phpstan/phpstan-phpunit ^1.0|^2.0
+spatie/laravel-ray ^1.26
